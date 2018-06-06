@@ -1,0 +1,1 @@
+While this is not a soap tester it can be used to mock out soap endpoints the main trick is to create a mock WSDL that the soap utilities can validate against
